@@ -1,0 +1,13 @@
+weapons_dataset/
+yolo_dataset/
+yolo_dataset.zip
+runs/
+yolov8s-cls.pt
+results.png
+addi+scores/
+old/
+Rajwarsa_extra/
+telemetry.db
+__pycache__/
+*.pyc
+*.ipynb
