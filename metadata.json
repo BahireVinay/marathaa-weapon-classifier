@@ -1,5 +1,8 @@
 {
   "name": "Maratha Weapon Classifier",
   "description": "Digital Heritage Preservation & Artifact Intelligence System for classifying 15 Maratha-era historical weapon categories.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
