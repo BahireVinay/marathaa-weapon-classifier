@@ -1,5 +1,6 @@
 # ⚔️ Maratha Warfield Weapon Classifier
 https://maratha-weapon-classifier.streamlit.app
+https://maratha-weapon-classifier.vercel.app/
 An end-to-end, containerized Computer Vision microservice designed to automate the triage and identification of historical artifacts. 
 
 ## 📌 Project Overview
